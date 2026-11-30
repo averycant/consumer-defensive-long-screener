@@ -1,0 +1,401 @@
+source_rank,ticker,company,snapshot_pe
+1,WMT,Walmart Inc.,50.83
+2,COST,Costco Wholesale Corporation,52.88
+3,KO,The Coca-Cola Company,28.73
+4,PG,The Procter & Gamble Company,26.05
+5,PM,Philip Morris International Inc.,27.41
+6,NSRGF,Nestlé S.A.,30.21
+7,NSRGY,Nestlé S.A.,30.21
+8,LRLCY,L'Oréal S.A.,37.68
+9,LRLCF,L'Oréal S.A.,37.68
+10,PEP,"PepsiCo, Inc.",18.19
+11,BUDFF,Anheuser-Busch InBev SA/NV,16.03
+12,BUD,Anheuser-Busch InBev SA/NV,16.03
+13,UL,Unilever PLC,23.68
+14,UNLYF,Unilever PLC,23.68
+15,BTI,British American Tobacco p.l.c.,15.82
+16,BTAFF,British American Tobacco p.l.c.,15.82
+17,MO,"Altria Group, Inc.",15.88
+18,MDLZ,"Mondelez International, Inc.",21.32
+19,MNST,Monster Beverage Corporation,38.71
+20,CL,Colgate-Palmolive Company,38.96
+21,TGT,Target Corporation,15.98
+22,NOGFY,"Nongfu Spring Co., Ltd.",25.73
+23,JAPAF,Japan Tobacco Inc.,16.90
+24,JAPAY,Japan Tobacco Inc.,16.90
+25,KMB,Kimberly-Clark Corporation,20.86
+26,NNFSF,"Nongfu Spring Co., Ltd.",25.73
+27,LBLCF,Loblaw Companies Limited,31.07
+28,LOBLY,Loblaw Companies Limited,31.07
+29,DEO,Diageo plc,32.57
+30,DGEAF,Diageo plc,32.57
+31,HEINY,Heineken N.V.,20.74
+32,CCEP,Coca-Cola Europacific Partners PLC,24.28
+33,HINKF,Heineken N.V.,20.74
+34,KDP,Keurig Dr Pepper Inc.,31.94
+35,FMXUF,"Fomento Económico Mexicano, S.A.B. de C.V.",25.27
+36,DANOY,Danone S.A.,22.78
+37,RBGPF,Reckitt Benckiser Group plc,12.96
+38,RBGLY,Reckitt Benckiser Group plc,12.96
+39,WMMVY,"Wal-Mart de México, S.A.B. de C.V.",18.64
+40,HNIKF,--,20.74
+41,TSCDF,Tesco PLC,18.43
+42,TSCDY,Tesco PLC,18.43
+43,GPDNF,Danone S.A.,22.78
+44,FMX,"Fomento Económico Mexicano, S.A.B. de C.V.",25.27
+45,DLMAY,Dollarama Inc.,44.79
+46,DLMAF,Dollarama Inc.,44.79
+47,SYY,Sysco Corporation,22.15
+48,EL,The Estée Lauder Companies Inc.,110.81
+49,KR,The Kroger Co.,40.31
+50,HENOY,Henkel AG & Co. KGaA,18.88
+51,WOLWF,Woolworths Group Limited,45.11
+52,HSY,The Hershey Company,20.68
+53,HENKY,Henkel AG & Co. KGaA,18.88
+54,IMBBY,Imperial Brands PLC,14.48
+55,HENOF,Henkel AG & Co. KGaA,18.88
+56,ADRNY,Koninklijke Ahold Delhaize N.V.,14.00
+57,IMBBF,Imperial Brands PLC,14.48
+58,AHODF,Koninklijke Ahold Delhaize N.V.,14.00
+59,SVNDF,"Seven & i Holdings Co., Ltd.",17.36
+60,ADM,Archer-Daniels-Midland Company,13.24
+61,WNGRF,George Weston Limited,34.67
+62,SVNDY,"Seven & i Holdings Co., Ltd.",17.36
+63,DG,Dollar General Corporation,18.03
+64,KHC,The Kraft Heinz Company,--
+65,HELKF,Henkel AG & Co. KGaA,18.88
+66,DLTR,"Dollar Tree, Inc.",17.93
+67,CHD,"Church & Dwight Co., Inc.",34.60
+68,COCSF,"Coca-Cola FEMSA, S.A.B. de C.V.",20.31
+69,AJNMY,"Ajinomoto Co., Inc.",25.20
+70,HKHHF,Heineken Holding N.V.,19.84
+71,USFD,US Foods Holding Corp.,31.42
+72,HKHHY,Heineken Holding N.V.,19.84
+73,KAOCF,Kao Corporation,26.24
+74,STZ,"Constellation Brands, Inc.",12.66
+75,KAOOY,Kao Corporation,26.24
+76,AJINF,"Ajinomoto Co., Inc.",25.20
+77,CHLSY,Chocoladefabriken Lindt & Sprüngli AG,26.73
+78,LDSVF,Chocoladefabriken Lindt & Sprüngli AG,26.73
+79,CCHGY,Coca-Cola HBC AG,18.86
+80,TSN,"Tyson Foods, Inc.",49.38
+81,CCHBF,Coca-Cola HBC AG,18.86
+82,EMBVF,"Arca Continental, S.A.B. de C.V.",22.39
+83,CLEGF,Coles Group Limited,26.98
+84,CABHF,Carlsberg A/S,20.51
+85,BDRFY,Beiersdorf Aktiengesellschaft,19.29
+86,PDRDF,Pernod Ricard SA,14.62
+87,PRNDY,Pernod Ricard SA,14.62
+88,CABGY,Carlsberg A/S,20.51
+89,BDRFF,Beiersdorf Aktiengesellschaft,19.29
+90,CABJF,Carlsberg A/S,20.51
+91,ASBFF,Associated British Foods plc,15.29
+92,ETTYF,Essity AB (publ),18.00
+93,GIS,"General Mills, Inc.",--
+94,KRYAY,Kerry Group plc,26.77
+95,ASBFY,Associated British Foods plc,15.29
+96,BG,Bunge Global SA,15.39
+97,PFGC,Performance Food Group Company,44.49
+98,DQJCF,Pan Pacific International Holdings Corporation,--
+99,KNBWF,"Kirin Holdings Company, Limited",13.05
+100,JDEPY,JDE Peet's N.V.,19.78
+101,ASBRF,"Asahi Group Holdings, Ltd.",14.60
+102,BMBOY,"Grupo Bimbo, S.A.B. de C.V.",24.35
+103,KRYAF,Kerry Group plc,26.77
+104,KNBWY,"Kirin Holdings Company, Limited",13.05
+105,DQJCY,Pan Pacific International Holdings Corporation,
+106,ASBHY,"Asahi Group Holdings, Ltd.",14.60
+107,COKE,"Coca-Cola Consolidated, Inc.",25.84
+108,MTRAF,Metro Inc.,23.30
+109,JRONF,"Jerónimo Martins, SGPS, S.A.",21.82
+110,WLMIY,Wilmar International Limited,9.72
+111,SJM,The J. M. Smucker Company,57.19
+112,BMBRF,BIM Birlesik Magazalar A.S.,14.61
+113,BF-A,Brown-Forman Corporation,18.88
+114,JRONY,"Jerónimo Martins, SGPS, S.A.",21.82
+115,JBS,JBS N.V.,18.69
+116,CLX,The Clorox Company,20.03
+117,MKC-V,"McCormick & Company, Incorporated",8.98
+118,BF-B,Brown-Forman Corporation,18.88
+119,MKC,"McCormick & Company, Incorporated",8.98
+120,PUGBY,"Puig Brands, S.A.",20.36
+121,UNCHF,Unicharm Corporation,30.43
+122,LOTBY,Lotus Bakeries NV,60.06
+123,BJ,"BJ's Wholesale Club Holdings, Inc.",19.55
+124,HRL,Hormel Foods Corporation,36.63
+125,MNHVF,Mowi ASA,15.04
+126,SAPIF,Saputo Inc.,24.33
+127,MHGVY,Mowi ASA,15.04
+128,MICC,The Magnum Ice Cream Company N.,61.04
+129,KKOYF,Kesko Oyj,22.79
+130,KKOYY,Kesko Oyj,22.79
+131,KIKOF,Kikkoman Corporation,24.23
+132,WHGLY,WH Group Limited,7.20
+133,CPPCY,CP ALL Public Company Limited,15.14
+134,SSDOY,"Shiseido Company, Limited",35.40
+135,ORKLF,Orkla ASA,16.20
+136,KIKOY,Kikkoman Corporation,24.23
+137,CIADY,China Mengniu Dairy Company Limited,37.79
+138,SSDOF,"Shiseido Company, Limited",35.40
+139,CRERF,Carrefour SA,10.89
+140,STBFY,Suntory Beverage & Food Limited,17.99
+141,STBFF,Suntory Beverage & Food Limited,17.99
+142,ORKLY,Orkla ASA,16.20
+143,PUIGF,"Puig Brands, S.A.",20.36
+144,JSAIY,J Sainsbury plc,17.93
+145,TYCMY,Tingyi (Cayman Islands) Holding Corp.,13.31
+146,DNOPF,Dino Polska S.A.,23.39
+147,TBVPY,Thai Beverage Public Company Limited,11.07
+148,DVCMY,Davide Campari-Milano N.V.,30.35
+149,DVDCF,Davide Campari-Milano N.V.,30.35
+150,CRHKY,China Resources Beer (Holdings) Company Limited,21.28
+151,DNOPY,Dino Polska S.A.,23.39
+152,TSGTF,Tsingtao Brewery Company Limited,17.37
+153,TSGTY,Tsingtao Brewery Company Limited,17.37
+154,MEJHY,"Meiji Holdings Co., Ltd.",29.82
+155,BPPPF,Bid Corporation Limited,18.43
+156,PRMB,Primo Brands Corporation,43.83
+157,MEJHF,"Meiji Holdings Co., Ltd.",29.82
+158,MXGBF,Molson Coors Canada Inc.,
+159,SALRF,SalMar ASA,24.02
+160,EDU,New Oriental Education & Technology Group Inc.,16.39
+161,TBBB,BBB Foods Inc.,
+162,TAP-A,Molson Coors Beverage Company,8.59
+163,BRRLY,Barry Callebaut AG,43.62
+164,SALRY,SalMar ASA,24.02
+165,EMLAF,Empire Company Limited,53.48
+166,KKOAF,Kesko Oyj,22.79
+167,CELH,"Celsius Holdings, Inc.",33.88
+168,DAR,Darling Ingredients Inc.,9.29
+169,SFD,"Smithfield Foods, Inc.",8.37
+170,BYCBF,Barry Callebaut AG,43.62
+171,TAP,Molson Coors Beverage Company,8.59
+172,CAG,"Conagra Brands, Inc.",
+173,LW,"Lamb Weston Holdings, Inc.",28.61
+174,CPB,The Campbell's Company,18.40
+175,PPC,Pilgrim's Pride Corporation,21.99
+176,ELF,"e.l.f. Beauty, Inc.",78.62
+177,TSUKY,"Toyo Suisan Kaisha, Ltd.",14.24
+178,AXFOY,Axfood AB (publ),25.30
+179,KCDMY,"Kimberly-Clark de México, S. A. B. de C. V.",14.91
+180,AXFOF,Axfood AB (publ),25.30
+181,ACI,"Albertsons Companies, Inc.",
+182,SOOBF,Sapporo Breweries Limited,101.84
+183,INGR,Ingredion Incorporated,10.43
+184,GCHEF,"Grupo Comercial Chedraui, S.A.B. de C.V.",17.22
+185,TAL,TAL Education Group,7.70
+186,SGLJF,Strauss Group Ltd.,16.74
+187,OLLI,"Ollie's Bargain Outlet Holdings, Inc.",20.67
+188,PSMT,"PriceSmart, Inc.",32.47
+189,EMLZF,Emmi AG,23.10
+190,GMKKY,"Gruma, S.A.B. de C.V.",10.74
+191,NFPDF,"Nissin Foods Holdings Co.,Ltd.",18.32
+192,YKLTY,"Yakult Honsha Co.,Ltd.",18.35
+193,UPBMF,United Plantations Berhad,23.07
+194,UPCHY,Uni-President China Holdings Ltd,13.95
+195,DFIHY,DFI Retail Group Holdings Limited,14.51
+196,CUYTY,Colruyt Group N.V.,9.24
+197,SFM,"Sprouts Farmers Market, Inc.",9.86
+198,GLAPF,Glanbia plc,19.66
+199,LAUR,"Laureate Education, Inc.",12.34
+200,BMRRY,B&M European Value Retail plc,
+201,CCOJY,Coca-Cola Bottlers Japan Holdings Inc.,36.42
+202,GLAPY,Glanbia plc,19.66
+203,CCOJF,Coca-Cola Bottlers Japan Holdings Inc.,36.42
+204,IPAR,"Interparfums, Inc.",26.86
+205,ARHUF,AAK AB (publ.),12.65
+206,CHEF,"The Chefs' Warehouse, Inc.",43.84
+207,GPAGF,"Gruma, S.A.B. de C.V.",10.74
+208,YKLTF,"Yakult Honsha Co.,Ltd.",18.35
+209,AKO-B,Embotelladora Andina S.A.,14.72
+210,YMZBY,"Yamazaki Baking Co., Ltd.",20.69
+211,KWPCF,Kewpie Corporation,25.81
+212,KOBCY,"Kobe Bussan Co., Ltd.",21.13
+213,TSUKF,"Toyo Suisan Kaisha, Ltd.",14.24
+214,KOBNF,"Kobe Bussan Co., Ltd.",21.13
+215,PIFFY,PT Indofood CBP Sukses Makmur Tbk,10.00
+216,NSFMF,Nisshin Seifun Group Inc.,16.63
+217,RPHCF,"Rohto Pharmaceutical Co.,Ltd.",20.58
+218,CRWCY,Cranswick plc,18.11
+219,CVSA,Covista Inc.,14.47
+220,POST,"Post Holdings, Inc.",14.02
+221,NIPMY,NH Foods Ltd.,19.50
+222,AKO-A,Embotelladora Andina S.A.,14.72
+223,CRWKF,Cranswick plc,18.11
+224,NCHEY,Nichirei Corporation,21.30
+225,WWNTY,Want Want China Holdings Limited,7.62
+226,NHFOF,NH Foods Ltd.,19.50
+227,PIFMY,PT Indofood Sukses Makmur Tbk,5.93
+228,TKHIF,Takara Holdings Inc.,29.90
+229,FIZZ,National Beverage Corp.,20.17
+230,COCO,"The Vita Coco Company, Inc.",31.22
+231,OCDDY,Ocado Group plc,--
+232,NSOMF,"The Nisshin OilliO Group,Ltd.",15.93
+233,ROYUY,Royal Unibrew A/S,14.35
+234,LRN,"Stride, Inc.",11.22
+235,ROYUF,Royal Unibrew A/S,14.35
+236,TATYF,Tate & Lyle plc,36.00
+237,FSRCY,First Resources Limited,7.68
+238,TATYY,Tate & Lyle plc,36.00
+239,CALM,"Cal-Maine Foods, Inc.",56.22
+240,LIOPF,Lion Corporation,25.28
+241,REMYY,Rémy Cointreau SA,40.65
+242,HEGIY,Hengan International Group Company Limited,8.36
+243,SUEZY,Südzucker AG,--
+244,MZTI,The Marzetti Company,18.06
+245,UNFI,"United Natural Foods, Inc.",38.27
+246,FRPT,"Freshpet, Inc.",25.54
+247,GNCGY,Greencore Group plc,507.77
+248,BKFKY,P/F Bakkafrost,18.60
+249,KBYPF,"Kobayashi Pharmaceutical Co., Ltd.",113.50
+250,TROLB,"Tootsie Roll Industries, Inc.",32.40
+251,PRBZF,Premium Brands Holdings Corporation,56.20
+252,BICEY,Société BIC SA,22.28
+253,REMYF,Rémy Cointreau SA,40.65
+254,BICEF,Société BIC SA,22.28
+255,SUEZF,Südzucker AG,--
+256,LOPE,"Grand Canyon Education, Inc.",12.23
+257,ASAIY,Sendas Distribuidora S.A.,12.49
+258,LYSFY,Lerøy Seafood Group ASA,34.64
+259,LIOPY,Lion Corporation,25.28
+260,CLBEY,"Calbee, Inc.",22.84
+261,NCHEF,Nichirei Corporation,21.30
+262,TR,"Tootsie Roll Industries, Inc.",32.40
+263,BKFKF,P/F Bakkafrost,18.60
+264,GARPY,Golden Agri-Resources Ltd,6.15
+265,NWL,Newell Brands Inc.,--
+266,TBLMF,Tiger Brands Limited,12.54
+267,MLFNF,Maple Leaf Foods Inc.,48.69
+268,ITOEF,"Ito En, Ltd.",89.19
+269,MH,"McGraw Hill, Inc.",34.33
+270,CENT,Central Garden & Pet Company,12.29
+271,PHPMF,Philip Morris CR a.s.,15.89
+272,MTTWF,Metro AG,--
+273,PRRFY,Premier Foods plc,12.85
+274,NISUF,Nissui Corporation,12.35
+275,CBCFF,"Calbee, Inc.",22.84
+276,SAM,"The Boston Beer Company, Inc.",--
+277,KSRYY,KOSE Holdings Corporation,26.64
+278,NISUY,Nissui Corporation,12.35
+279,KGMEF,"Kagome Co., Ltd.",20.23
+280,CENTA,Central Garden & Pet Company,12.29
+281,DAO,"Youdao, Inc.",68.51
+282,MXUBY,MIXUE Group,10.07
+283,NNWWF,The North West Company Inc.,19.98
+284,ASTVF,Austevoll Seafood ASA,19.64
+285,LIFCF,Life Corporation,13.27
+286,KOSCF,KOSE Holdings Corporation,26.64
+287,SPB,"Spectrum Brands Holdings, Inc.",36.87
+288,BRBR,"BellRing Brands, Inc.",12.86
+289,HLF,Herbalife Ltd.,10.54
+290,JJSF,J&J Snack Foods Corp.,25.30
+291,PRDO,Perdoceo Education Corporation,9.87
+292,PORBF,Pola Orbis Holdings Inc.,29.15
+293,HOFJF,House Foods Group Inc.,39.21
+294,NOMD,Nomad Foods Limited,11.70
+295,KBKIF,"Kotobuki Spirits Co., Ltd.",31.62
+296,UVRBY,Universal Robina Corporation,11.83
+297,TUFBY,Thai Union Group Public Company Limited,10.50
+298,KARNF,Kernel Holding S.A.,17.22
+299,MPEVF,M.P. Evans Group PLC,10.32
+300,EZKGF,"Ezaki Glico Co., Ltd.",57.29
+301,CLOEF,Cloetta AB (publ),19.22
+302,ANDE,"The Andersons, Inc.",7.31
+303,HLFGY,Hilton Food Group plc,19.40
+304,IMKTA,"Ingles Markets, Incorporated",14.46
+305,ICOSF,Intercos S.p.A.,24.91
+306,JWLLF,Jamieson Wellness Inc.,27.85
+307,FQVTY,Fevertree Drinks PLC,44.41
+308,ARZTY,ARYZTA AG,10.66
+309,FQVTF,Fevertree Drinks PLC,44.41
+310,EPC,Edgewell Personal Care Company,--
+311,SAOGF,"Seria Co., Ltd.",14.95
+312,BGCHY,Bega Cheese Limited,36.40
+313,ARZTF,ARYZTA AG,10.66
+314,PIGEF,Pigeon Corporation,26.38
+315,DOLE,Dole plc,13.33
+316,AGRO,Adecoagro S.A.,12.36
+317,SENEB,Seneca Foods Corporation,10.24
+318,SENEA,Seneca Foods Corporation,10.24
+319,MRUHF,Umios Corporation,10.59
+320,GO,Grocery Outlet Holding Corp.,--
+321,DMC,Del Monte Corporation,14.71
+322,CHFHY,China Foods Limited,9.87
+323,STRA,"Strategic Education, Inc.",123.77
+324,HTOCF,H2O Retailing Corporation,8.63
+325,FLO,"Flowers Foods, Inc.",37.20
+326,SMPL,The Simply Good Foods Company,--
+327,AKEJF,"ARIAKE JAPAN Co., Ltd.",17.87
+328,SKSDF,Sakata Seed Corporation,16.64
+329,LSDAF,Lassonde Industries Inc.,10.05
+330,SISAF,Sipef NV,9.75
+331,AFYA,Afya Limited,--
+332,UTI,"Universal Technical Institute, Inc.",31.88
+333,RLEVF,Rami Levi Chain Stores Hashikma Marketing 2006 Ltd,21.16
+334,TPB,"Turning Point Brands, Inc.",36.23
+335,STBGY,Scandinavian Tobacco Group A/S,9.75
+336,AIIR,AIR Global PLC,--
+337,EDESY,Elders Limited,21.41
+338,AVO,"Mission Produce, Inc.",504.72
+339,GRNCY,GrainCorp Limited,--
+340,SNDVF,Scandinavian Tobacco Group A/S,9.75
+341,HELE,Helen of Troy Limited,--
+342,HLTFF,Hilton Food Group plc,19.40
+343,WEST,Westrock Coffee Company,--
+344,UVV,Universal Corporation,--
+345,BNGRF,Savencia SA,9.60
+346,AGTFF,AGT FOOD & INGREDIENTS INC.,--
+347,APEI,"American Public Education, Inc.",17.47
+348,BAGFF,A.G. BARR p.l.c.,14.64
+349,ACNFF,Acomo N.V.,11.97
+350,JBSS,"John B. Sanfilippo & Son, Inc.",12.80
+351,LINC,Lincoln Educational Services Corporation,29.01
+352,PXED,"Phoenix Education Partners, Inc.",8.35
+353,YSWY,"Yesway, Inc.",8.60
+354,SGLLF,Ricegrowers Limited,14.20
+355,ODD,Oddity Tech Ltd.,88.76
+356,NGVC,"Natural Grocers by Vitamin Cottage, Inc.",13.51
+357,AAYYY,Australian Agricultural Company Limited,9.43
+358,VLGEA,"Village Super Market, Inc.",11.42
+359,NJMVF,Nichols plc,16.45
+360,HLNFF,High Liner Foods Incorporated,11.12
+361,MAMA,"Mama's Creations, Inc.",65.45
+362,OFRM,"Once Upon a Farm, PBC",--
+363,MAGN,Magnera Corporation,--
+364,UELKY,Ülker Bisküvi Sanayi A.S.,14.69
+365,ALFDF,Astral Foods Limited,4.20
+366,OTLY,Oatly Group AB (publ),--
+367,SIGRF,Sligro Food Group N.V.,11.34
+368,ZNZNF,Zinzino AB (publ),9.67
+369,AGCC,Agencia Comercial Spirits Ltd,243.37
+370,VITL,"Vital Farms, Inc.",--
+371,INDFY,Indofood Agri Resources Ltd.,4.69
+372,AMNF,"Armanino Foods of Distinction, Inc.",19.34
+373,SARDY,Sanford Limited,8.31
+374,CASK,"Sempreon, Inc.",--
+375,AFRI,Forafric Global PLC,--
+376,FMBRY,Famous Brands Limited,8.94
+377,CBYDF,Corby Spirit and Wine Limited,8.84
+378,CRBBF,Corby Spirit and Wine Limited,8.84
+379,WILCF,G. Willi-Food International Ltd.,12.54
+380,LWAY,"Lifeway Foods, Inc.",40.78
+381,ALCO,"Alico, Inc.",42.93
+382,CPKRF,Canada Packers Inc.,39.60
+383,ACU,Acme United Corporation,24.34
+384,FEDOF,"Feed One Co.,Ltd.",7.47
+385,USNA,"USANA Health Sciences, Inc.",--
+386,SDSYA,"South Dakota Soybean Processors, LLC",6.43
+387,PRE,Prenetics Global Limited,--
+388,LFHTF,Leifheit Aktiengesellschaft,203.46
+389,LMNR,Limoneira Company,--
+390,SUGRF,Sucro Limited,3.97
+391,NFTN,NFiniTi Inc.,--
+392,NATR,"Nature's Sunshine Products, Inc.",13.18
+393,BRCC,BRC Inc.,--
+394,STNT,Stevia Nutra Corp,--
+395,FC,Franklin Covey Co.,31.21
+396,LGCY,Legacy Education Inc.,14.33
+397,ENHA,Enhanced Group Inc.,--
+398,ORIOF,ORIOR AG,5.06
+399,KPTSF,KP Tissue Inc.,12.12
+400,SKIN,SkinHealth Systems Inc.,--
